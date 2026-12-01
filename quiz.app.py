@@ -1,7 +1,7 @@
 import streamlit as st
 st. set_page_config("Quiz for today",page_icon="✨")
 
-with sidebar:
+with st.sidebar:
   st.header("Greeting")
   name =  st.text_input("Enter your name:")
 st.title("Welcome to today quiz",{name})
