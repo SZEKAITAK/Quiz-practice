@@ -11,11 +11,11 @@ with tab1:
   food = st.selectbox("What you want to eat tonight?",["HongKong food","Taiwansese food","Thai food","Japanese food","other"])
   if food == "Hong Kong food":
     result = st.warning("Have you decided what to eat???")
-  if food == "Taiwansese food":
+  elif food == "Taiwansese food":
     result = st.error("Find a nice restaurant")
-  if food == "Thai food":
+  elif food == "Thai food":
     result = st.success("That a good choice")
-  if food == "Japanese food":
+  elif food == "Japanese food":
     result = st.error("WE HAVE TRIED IT BEFORE!!")
   else:
     result = st.write("Give me your recommendation.")
