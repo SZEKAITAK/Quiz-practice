@@ -19,7 +19,7 @@ with tab1:
     result = st.error("WE HAVE TRIED IT BEFORE!!")
   else:
     result = st.write("Give me your recommendation.")
-  st.metric(result)
+
     
              
                                                        
