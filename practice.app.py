@@ -14,13 +14,13 @@ st.header("Quarter Revenue Overview")
 col1,col2,col3 = st.columns(3)
 with col1:
   st.header("Quarter 1 revenue")
-  st.write("Q1: $1.4 million)
+  st.write("Q1: $1.4 million")
 with col2:
   st.header("Quarter 2 revenue")
-  st.write("Q1: $1.5 million)
+  st.write("Q2: $1.5 million")
 with col3:
   st.header("Quarter 3 revenue")
-  st.write("Q1: $1.3 million)
+  st.write("Q3: $1.3 million")
   
 tab1, tab2, tab3 = st.tabs(["Sales Data","Customer Insight","Market Trend"])
 with tab1:
