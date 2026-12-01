@@ -1,3 +1,4 @@
+
 import streamlit as st
 import time
 import pandas as pd
@@ -5,10 +6,11 @@ sales_data = {
     "Q1 2024": 1.2,
     "Q2 2024": 1.5,
     "Q3 2024": 1.3,
-    "Q4 2024": 1.6,
-}
+    "Q4 2024": 1.6,}
+
 st.title("Business Performance Dashboard")
 st.write("This dashboard is to analyse the company recent business performance.")
+st.header("Quarter Revenue Overview")
 col1,col2,col3 = st.columns(3)
 with col1:
   st.header("Quarter 1 revenue")
@@ -19,6 +21,7 @@ with col2:
 with col3:
   st.header("Quarter 3 revenue")
   st.write("Q1: $1.3 million)
+  
 tab1, tab2, tab3 = st.tabs(["Sales Data","Customer Insight","Market Trend"])
 with tab1:
   st.write("Sales Data")
