@@ -16,7 +16,7 @@ with tab1:
   if food == "Thai food":
     result = st.success("That a good choice")
   if food == "Japanese food":
-    result = st.error("WE HAVE TRIED IT BEFORE!!)
+    result = st.error("WE HAVE TRIED IT BEFORE!!")
   else:
     result = st.text.input("Enter what you want to eat")
   st.metric(result)
