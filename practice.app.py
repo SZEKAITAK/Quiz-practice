@@ -26,7 +26,7 @@ tab1, tab2, tab3 = st.tabs(["Sales Data","Customer Insight","Market Trend"])
 with tab1:
   st.write("Sales Data")
   for quarter, rev in sales_data.items():
-  st.write(f"{quarter}: {rev}")
+      st.write(f"{quarter}: {rev}")
   df = pd.DataFrame(
         {"Revenue (in M$)": list(sales_data.values())},
         index=list(sales_data.keys()))
