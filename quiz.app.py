@@ -8,7 +8,7 @@ st.title("Welcome to today quiz",{name})
 tab1,tab2 = st.tabs(["Conceptual","Numerical"])
 with tab1:
   st.subheader("Conceptual Question")
-  food = st.selectbox("What you want to eat tonight?",["HongKong food","Taiwansese food","Thai food","Japanese food","other)
+  food = st.selectbox("What you want to eat tonight?",["HongKong food","Taiwansese food","Thai food","Japanese food","other")
   if food == "Hong Kong food":
     result = st.warning("Have you decided what to eat???")
   if food == "Taiwansese food":
